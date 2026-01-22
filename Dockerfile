@@ -1,4 +1,5 @@
 FROM python:3.11
+# FROM python:3.11-slim #Lightweight Python image
 
 WORKDIR /app
 
